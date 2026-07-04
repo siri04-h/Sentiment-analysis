@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Sentiment Analysis</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Movie Review Sentiment Analysis</h1>
+
+<form action="/predict" method="POST">
+
+<textarea
+name="review"
+placeholder="Enter your movie review here...">
+</textarea>
+
+<br>
+
+<button type="submit">
+
+Predict
+
+</button>
+
+</form>
+
+<div class="result">
+
+{{ prediction }}
+
+</div>
+
+</div>
+
+
+</body>
+
+</html>
